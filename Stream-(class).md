@@ -82,3 +82,8 @@ Sets the channel mask to be used by the input stream.
 public void setOutputChannelMask(int[] channelMasks) throws Exception
 ```
 Sets the channel mask to be used by the output stream.
+
+```java
+public void setAudioAPI(@NonNull String audioAPI) throws Exception
+```
+Sets the audio API to be used by Oboe. "AAudio", "OpenSL_ES", and "Undefined" are options.
