@@ -7,7 +7,7 @@
 public Stream(@Nullable AudioDeviceInfo InputDevice, @Nullable AudioDeviceInfo OutputDevice) throws Exception
 ```
 Takes AudioDeviceInfo's device IDs and instantiates the class with them. You will have to use AudioManager to retrieve an AudioDeviceInfo instance.
-#### **Initialization and Retrieval:**
+#### **Initialization and Operation:**
 ```java
 public void initialize(@NonNull Context context) throws Exception
 ```
@@ -27,3 +27,5 @@ Retrieves raw float input from active microphone/USB device acting as input.
 public void sendOutput(float[] samples) throws Exception
 ```
 Sends raw input to active output device.
+
+#### **Retrieval:**
