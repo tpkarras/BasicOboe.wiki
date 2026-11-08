@@ -86,4 +86,29 @@ Sets the channel mask to be used by the output stream.
 ```java
 public void setAudioAPI(@NonNull String audioAPI) throws Exception
 ```
-Sets the audio API to be used by Oboe. "AAudio", "OpenSL_ES", and "Undefined" are options.
+Sets the audio API to be used by Oboe.
+
+```java
+public void setPerformanceMode(@NonNull String mode) throws Exception
+```
+Sets the performance mode to be used by Oboe.
+
+```java
+public void setPerformanceMode(@NonNull String mode) throws Exception
+```
+Sets the performance mode to be used by Oboe.
+
+```java
+setFramesPerCallback(int frames)
+```
+Sets the amount of frames the callback/engine receives.
+
+```java
+setInputSpatialization(int frames)
+```
+Sets a flag on the input stream indicating that content is already spatialized.
+
+```java
+setOutputSpatialization(int frames)
+```
+Sets a flag on the output stream indicating that content is already spatialized.
