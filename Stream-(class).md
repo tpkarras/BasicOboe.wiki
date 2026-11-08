@@ -94,21 +94,21 @@ public void setPerformanceMode(@NonNull String mode) throws Exception
 Sets the performance mode to be used by Oboe.
 
 ```java
-public void setPerformanceMode(@NonNull String mode) throws Exception
-```
-Sets the performance mode to be used by Oboe.
-
-```java
-setFramesPerCallback(int frames)
+public void setFramesPerCallback(int frames)
 ```
 Sets the amount of frames the callback/engine receives.
 
 ```java
-setInputSpatialization(int frames)
+public void setInputSpatialization(int frames)
 ```
 Sets a flag on the input stream indicating that content is already spatialized.
 
 ```java
-setOutputSpatialization(int frames)
+public void setInputUsage(boolean isSpatial) throws Exception
 ```
-Sets a flag on the output stream indicating that content is already spatialized.
+Sets the use case on the input stream.
+
+```java
+public void setOutputUsage(boolean isSpatial) throws Exception
+```
+Sets the use case on the output stream.
