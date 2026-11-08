@@ -1,4 +1,4 @@
 Welcome to the BasicOboe wiki, here you will find information on how to incorporate BasicOboe into your project.
 
 ### Usage
-1. [Learn more about the stream class](https://github.com/tpkarras/BasicOboe/wiki/Stream_(class))
+1. [Learn more about the stream class](https://github.com/tpkarras/BasicOboe/wiki/Stream%20(class))
