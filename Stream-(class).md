@@ -72,3 +72,13 @@ Sets the amount of channels the input stream will use.
 public void setOutputChannelCount(int channels) throws Exception
 ```
 Sets the amount of channels the output stream will use.
+
+```java
+public void setInputChannelMask(int[] channelMasks) throws Exception
+```
+Sets the channel mask to be used by the input stream.
+
+```java
+public void setOutputChannelMask(int[] channelMasks) throws Exception
+```
+Sets the channel mask to be used by the output stream.
