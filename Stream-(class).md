@@ -26,7 +26,7 @@ Retrieves raw float input from active microphone/USB device acting as input.
 ```java
 public void sendOutput(float[] samples) throws Exception
 ```
-Sends raw input to active output device.
+Sends raw float audio to active output device.
 
 #### **Retrieval:**
 > [!NOTE]
