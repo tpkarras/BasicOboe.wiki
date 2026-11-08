@@ -2,8 +2,22 @@
 
 ### Core functions
 
-* **Constructor:**
+#### **Constructor:**
 ```java
 public Stream(@Nullable AudioDeviceInfo InputDevice, @Nullable AudioDeviceInfo OutputDevice) throws Exception
 ```
 Takes AudioDeviceInfo's device IDs and instantiates the class with them. You will have to use AudioManager to retrieve an AudioDeviceInfo instance.
+#### **Initialization and Retrieval:**
+```java
+public void initialize(@NonNull Context context) throws Exception
+```
+Takes prior settings (if set) and uses them to create and open a stream. Oboe requires you to have a valid package name hence why you must pass a context from the applicaiton.
+```java
+public float[] getInput() throws Exception
+```
+Retrieves raw float input from active microphone/USB device acting as input.
+
+```java
+public void sendOutput(float[] samples) throws Exception
+```
+Sends raw input to active output device.
