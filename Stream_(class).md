@@ -12,6 +12,12 @@ Takes AudioDeviceInfo's device IDs and instantiates the class with them. You wil
 public void initialize(@NonNull Context context) throws Exception
 ```
 Takes prior settings (if set) and uses them to create and open a stream. Oboe requires you to have a valid package name hence why you must pass a context from the applicaiton.
+
+```java
+public void terminate() throws Exception 
+```
+Terminates active Oboe session.
+
 ```java
 public float[] getInput() throws Exception
 ```
