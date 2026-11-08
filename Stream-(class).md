@@ -30,7 +30,7 @@ Sends raw input to active output device.
 
 #### **Retrieval:**
 > [!NOTE]
-> All functions retrieve an integer array containing one or two elements. (If in duplex mode, Index 0 is input and index 1 is output.)
+> Get functions retrieve an integer array containing one or two elements. (If in duplex mode, Index 0 is input and index 1 is output.)
 ```java
 public int[] getSampleRates() throws Exception
 ```
@@ -45,3 +45,10 @@ Gets channel count(s) from active Oboe session.
 public int[] getDeviceIds() throws Exception
 ```
 Gets device ID(s) from active Oboe session.
+
+> [!NOTE]
+> Classes containing static constants can be found in the package "org.tpkarras.basicoboe.bridge.constants".
+```java
+public void setFormat(@NonNull String format) throws Exception
+```
+Sets format to be used by Oboe, [Must be one of the options provided by Oboe.](https://github.com/google/oboe/blob/main/docs/FullGuide.md#audio-format)
