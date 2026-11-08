@@ -54,11 +54,21 @@ public void setFormat(@NonNull String format) throws Exception
 Sets format to be used by Oboe, [Must be one of the options provided by Oboe.](https://github.com/google/oboe/blob/main/docs/FullGuide.md#audio-format)
 
 ```java
-public void setInputSampleRate(int sampleRate) throws Exception {
+public void setInputSampleRate(int sampleRate) throws Exception
 ```
 Sets sample rate for the input stream to be used by Oboe.
 
 ```java
-public void setOutputSampleRate(int sampleRate) throws Exception {
+public void setOutputSampleRate(int sampleRate) throws Exception
 ```
 Sets sample rate for the output stream to be used by Oboe.
+
+```java
+public void setInputChannelCount(int channels) throws Exception
+```
+Sets the amount of channels the input stream will use.
+
+```java
+public void setOutputChannelCount(int channels) throws Exception
+```
+Sets the amount of channels the output stream will use.
