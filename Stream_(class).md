@@ -29,3 +29,7 @@ public void sendOutput(float[] samples) throws Exception
 Sends raw input to active output device.
 
 #### **Retrieval:**
+```java
+public int[] getSampleRates() throws Exception
+```
+Gets sample rate(s) from active Oboe session.
