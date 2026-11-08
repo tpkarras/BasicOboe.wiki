@@ -52,3 +52,13 @@ Gets device ID(s) from active Oboe session.
 public void setFormat(@NonNull String format) throws Exception
 ```
 Sets format to be used by Oboe, [Must be one of the options provided by Oboe.](https://github.com/google/oboe/blob/main/docs/FullGuide.md#audio-format)
+
+```java
+public void setInputSampleRate(int sampleRate) throws Exception {
+```
+Sets sample rate for the input stream to be used by Oboe.
+
+```java
+public void setOutputSampleRate(int sampleRate) throws Exception {
+```
+Sets sample rate for the output stream to be used by Oboe.
