@@ -29,6 +29,8 @@ public void sendOutput(float[] samples) throws Exception
 Sends raw input to active output device.
 
 #### **Retrieval:**
+> [!NOTE]
+> All functions retrieve an integer array containing one or two elements. (If in duplex mode, Index 0 is input and index 1 is output.)
 ```java
 public int[] getSampleRates() throws Exception
 ```
