@@ -19,14 +19,14 @@ public void terminate() throws Exception
 Terminates active Oboe session.
 
 ```java
-public float[] getInput() throws Exception
+public ByteBuffer getInput() throws Exception
 ```
-Retrieves raw float input from active microphone/USB device acting as input.
+Retrieves a ByteBuffer of raw input in set format from active microphone/USB device acting as input.
 
 ```java
-public void sendOutput(float[] samples) throws Exception
+public void sendOutput(ByteBuffer samples) throws Exception
 ```
-Sends raw float audio to active output device.
+Sends a ByteBuffer of raw input in set format to active output device.
 
 #### **Retrieval:**
 > [!NOTE]
