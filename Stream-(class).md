@@ -51,6 +51,11 @@ public int[] getDeviceIds() throws Exception
 ```
 Gets device ID(s) from active Oboe session.
 
+```java
+public String[] getFormats() throws Exception
+```
+Gets format(s) from active Oboe session.
+
 > [!NOTE]
 > Classes containing static constants can be found in the package "org.tpkarras.basicoboe.bridge.constants".
 ```java
