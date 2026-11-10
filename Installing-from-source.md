@@ -1,4 +1,4 @@
-1. Clone the repository and import it into Android Studio or let Android Studio clone the project for you.
+1. Clone the repository and import it into Android Studio or let Android Studio clone and import the project for you.
 2. In the project's terminal, execute `.\gradle clean publishToMavenLocal`
 3. In Android Studio, Navigate to the **Files** menu and click on **Invalidate Caches...**
 4. Check **Clear file system cache and Local History** and click **Invalidate and Restart**
