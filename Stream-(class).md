@@ -56,6 +56,11 @@ public String[] getFormats() throws Exception
 ```
 Gets format(s) from active Oboe session.
 
+```java
+public boolean[] getSharingModes() throws Exception
+```
+Gets the current sharing mode(s) from active Oboe session.
+
 > [!NOTE]
 > Classes containing static constants can be found in the package "org.tpkarras.basicoboe.bridge.constants".
 ```java
@@ -102,6 +107,16 @@ Sets the audio API to be used by Oboe.
 public void setPerformanceMode(@NonNull String mode) throws Exception
 ```
 Sets the performance mode to be used by Oboe.
+
+```java
+public void setInputSharingMode(@NonNull boolean mode) throws Exception
+```
+Sets the input sharing mode to be used by Oboe. "false" is Shared, "true" is Exclusive.
+
+```java
+public void setOutputSharingMode(@NonNull boolean mode) throws Exception
+```
+Sets the output sharing mode to be used by Oboe. "false" is Shared, "true" is Exclusive.
 
 ```java
 public void setFramesPerCallback(int frames)
