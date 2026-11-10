@@ -42,6 +42,11 @@ public int[] getChannelCounts() throws Exception
 Gets channel count(s) from active Oboe session.
 
 ```java
+public int[] getChannelMasks() throws Exception
+```
+Gets channel mask(s) from active Oboe session.
+
+```java
 public int[] getDeviceIds() throws Exception
 ```
 Gets device ID(s) from active Oboe session.
