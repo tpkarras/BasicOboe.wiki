@@ -89,12 +89,12 @@ public void setOutputChannelCount(int channels) throws Exception
 Sets the amount of channels the output stream will use.
 
 ```java
-public void setInputChannelMask(int[] channelMasks) throws Exception
+public void setInputChannelMask(@NonNull int[] channelMasks) throws Exception
 ```
 Sets the channel mask to be used by the input stream.
 
 ```java
-public void setOutputChannelMask(int[] channelMasks) throws Exception
+public void setOutputChannelMask(@NonNull int[] channelMasks) throws Exception
 ```
 Sets the channel mask to be used by the output stream.
 
@@ -109,12 +109,12 @@ public void setPerformanceMode(@NonNull String mode) throws Exception
 Sets the performance mode to be used by Oboe.
 
 ```java
-public void setInputSharingMode(@NonNull boolean mode) throws Exception
+public void setInputSharingMode(boolean mode) throws Exception
 ```
 Sets the input sharing mode to be used by Oboe. "false" is Shared, "true" is Exclusive.
 
 ```java
-public void setOutputSharingMode(@NonNull boolean mode) throws Exception
+public void setOutputSharingMode(boolean mode) throws Exception
 ```
 Sets the output sharing mode to be used by Oboe. "false" is Shared, "true" is Exclusive.
 
@@ -129,11 +129,11 @@ public void setInputSpatialization(int frames)
 Sets a flag on the input stream indicating that content is already spatialized.
 
 ```java
-public void setInputUsage(boolean isSpatial) throws Exception
+public void setInputUsage(@NonNull String usage) throws Exception
 ```
 Sets the use case on the input stream.
 
 ```java
-public void setOutputUsage(boolean isSpatial) throws Exception
+public void setOutputUsage(@NonNull String usage) throws Exception
 ```
 Sets the use case on the output stream.
