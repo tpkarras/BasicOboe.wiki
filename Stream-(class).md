@@ -124,9 +124,15 @@ public void setFramesPerCallback(int frames)
 Sets the amount of frames the callback/engine receives.
 
 ```java
-public void setInputSpatialization(int frames)
+public void setInputSpatialization(boolean isSpatial) throws Exception
 ```
 Sets a flag on the input stream indicating that content is already spatialized.
+
+```java
+public void setOutputSpatialization(boolean isSpatial) throws Exception
+```
+Sets a flag on the input stream indicating that content is already spatialized.
+
 
 ```java
 public void setInputUsage(@NonNull String usage) throws Exception
