@@ -61,10 +61,15 @@ public boolean[] getSharingModes() throws Exception
 ```
 Gets the current sharing mode(s) from active Oboe session.
 
+```java
+public int[] getContentTypes() throws Exception
+```
+Gets the current content type(s) from active Oboe session.
+
 > [!NOTE]
 > Classes containing static constants can be found in the package "org.tpkarras.basicoboe.bridge.constants".
 ```java
-public void setFormat(@NonNull String format) throws Exception
+public void setFormat(@NonNull int format) throws Exception
 ```
 Sets format to be used by Oboe, [Must be one of the options provided by Oboe.](https://github.com/google/oboe/blob/main/docs/FullGuide.md#audio-format)
 
@@ -99,12 +104,12 @@ public void setOutputChannelMask(@NonNull int[] channelMasks) throws Exception
 Sets the channel mask to be used by the output stream.
 
 ```java
-public void setAudioAPI(@NonNull String audioAPI) throws Exception
+public void setAudioAPI(int audioAPI) throws Exception
 ```
 Sets the audio API to be used by Oboe.
 
 ```java
-public void setPerformanceMode(@NonNull String mode) throws Exception
+public void setPerformanceMode(int mode) throws Exception
 ```
 Sets the performance mode to be used by Oboe.
 
@@ -135,11 +140,26 @@ Sets a flag on the input stream indicating that content is already spatialized.
 
 
 ```java
-public void setInputUsage(@NonNull String usage) throws Exception
+public void setInputUsage(int usage) throws Exception
 ```
 Sets the use case on the input stream.
 
 ```java
-public void setOutputUsage(@NonNull String usage) throws Exception
+public void setOutputUsage(int usage) throws Exception
 ```
 Sets the use case on the output stream.
+
+```java
+public void setInputContentType(int contentType) throws Exception
+```
+Sets the content type on the input stream.
+
+```java
+public void setOutputContentType(int contentType) throws Exception
+```
+Sets the content type on the output stream.
+
+```java
+public void setSampleRateConversionQuality(int mode) throws Exception
+```
+Sets the sample rate conversion quality mode to be used by Oboe.
